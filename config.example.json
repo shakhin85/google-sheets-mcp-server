@@ -1,0 +1,7 @@
+{
+  "output_format": "compact",
+  "auth": {
+    "prefer_service_account": true,
+    "config_dir": "~/.config/google-sheets-mcp"
+  }
+}
